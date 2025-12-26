@@ -1,0 +1,597 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #000;
+    color: #fff;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+.container {
+    position: relative;
+    min-height: 100vh;
+}
+
+.bg-layer {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, #1a1a2e 0%, #0f0f1e 40%, #000000 100%);
+}
+
+.stars {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        radial-gradient(1px 1px at 10% 20%, white, transparent),
+        radial-gradient(1px 1px at 40% 70%, white, transparent),
+        radial-gradient(1px 1px at 50% 10%, white, transparent),
+        radial-gradient(1px 1px at 80% 80%, white, transparent),
+        radial-gradient(1px 1px at 90% 30%, white, transparent),
+        radial-gradient(1px 1px at 15% 60%, white, transparent),
+        radial-gradient(2px 2px at 70% 40%, rgba(255,255,255,0.8), transparent),
+        radial-gradient(1px 1px at 25% 90%, white, transparent),
+        radial-gradient(1px 1px at 60% 15%, white, transparent),
+        radial-gradient(1px 1px at 35% 45%, white, transparent),
+        radial-gradient(2px 2px at 85% 65%, rgba(255,255,255,0.6), transparent),
+        radial-gradient(1px 1px at 45% 85%, white, transparent);
+    background-size: 100% 100%;
+    animation: starsFloat 60s linear infinite;
+}
+
+@keyframes starsFloat {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-100px); }
+}
+
+.stars::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+        radial-gradient(1px 1px at 20% 50%, white, transparent),
+        radial-gradient(1px 1px at 75% 25%, white, transparent),
+        radial-gradient(1px 1px at 55% 75%, white, transparent),
+        radial-gradient(2px 2px at 30% 35%, rgba(255,255,255,0.7), transparent),
+        radial-gradient(1px 1px at 65% 55%, white, transparent),
+        radial-gradient(1px 1px at 12% 80%, white, transparent),
+        radial-gradient(1px 1px at 88% 45%, white, transparent);
+    background-size: 100% 100%;
+    animation: starsFloat 80s linear infinite reverse;
+}
+
+.nebula {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        radial-gradient(ellipse at 20% 30%, rgba(139, 92, 246, 0.12) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 70%, rgba(59, 130, 246, 0.08) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 50%, rgba(168, 85, 247, 0.06) 0%, transparent 60%);
+    animation: nebulaShift 20s ease-in-out infinite;
+}
+
+@keyframes nebulaShift {
+    0%, 100% { opacity: 0.6; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.1); }
+}
+
+.content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    height: 100vh;
+}
+
+.left-panel {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    border-right: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.portrait {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.portrait-box {
+    width: 320px;
+    height: 384px;
+    background: linear-gradient(to bottom right, rgba(88, 28, 135, 0.3), rgba(30, 58, 138, 0.3));
+    border-radius: 0.5rem;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+    overflow: hidden;
+}
+
+.portrait-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.level-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(234, 179, 8, 0.5);
+}
+
+.level-text {
+    color: #facc15;
+    font-weight: bold;
+}
+
+.star-container {
+    display: flex;
+    gap: 0.25rem;
+    margin-bottom: 1rem;
+}
+
+.star {
+    width: 20px;
+    height: 20px;
+    fill: #facc15;
+}
+
+.badges {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.badge {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.element-badge {
+    background: rgba(111, 38, 228, 0.2);
+    border: 1px solid rgba(120, 45, 180, 0.4);
+    color: #892ce0;
+}
+
+.path-badge {
+    background: rgba(228, 38, 212, 0.2);
+    border: 1px solid rgba(169, 45, 180, 0.4);
+    color: #bc2ce0;
+}
+
+.right-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+.header {
+    margin-bottom: 1.5rem;
+}
+
+.character-name {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(to right, #e9d5ff, #fae8ff, #fbcfe8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.character-title {
+    font-size: 1.25rem;
+    color: #d8b4fe;
+}
+
+.tabs {
+    display: flex;
+    gap: 0.25rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.tab {
+    padding: 0.75rem 1.5rem;
+    background: none;
+    border: none;
+    color: #6b7280;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.2s;
+}
+
+.tab:hover {
+    color: #d1d5db;
+}
+
+.tab.active {
+    color: #fff;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(to right, #a855f7, #ec4899);
+}
+
+.content-area {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 1rem;
+}
+
+.content-area::-webkit-scrollbar {
+    width: 8px;
+}
+
+.content-area::-webkit-scrollbar-track {
+    background: rgba(139, 92, 246, 0.1);
+    border-radius: 4px;
+}
+
+.content-area::-webkit-scrollbar-thumb {
+    background: rgba(139, 92, 246, 0.3);
+    border-radius: 4px;
+}
+
+.content-area::-webkit-scrollbar-thumb:hover {
+    background: rgba(139, 92, 246, 0.5);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    background: linear-gradient(to bottom right, rgba(88, 28, 135, 0.3), rgba(30, 58, 138, 0.3));
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    backdrop-filter: blur(4px);
+}
+
+.stat-label {
+    color: #9ca3af;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.stat-values {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e9d5ff;
+}
+
+.stat-max {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.story-card {
+    background: linear-gradient(to bottom right, rgba(88, 28, 135, 0.2), rgba(30, 58, 138, 0.2));
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    backdrop-filter: blur(4px);
+}
+
+.story-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #d8b4fe;
+    margin-bottom: 0.75rem;
+}
+
+.story-text {
+    color: #d1d5db;
+    line-height: 1.6;
+}
+
+.eidolons-container {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eidolons-glow {
+    position: absolute;
+    width: 384px;
+    height: 384px;
+    background: rgba(168, 85, 247, 0.05);
+    border-radius: 50%;
+    filter: blur(80px);
+}
+
+.constellation {
+    position: relative;
+    width: 100%;
+    max-width: 672px;
+    height: 550px;
+}
+
+.eidolon {
+    position: absolute;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.eidolon:hover {
+    transform: scale(1.1);
+}
+
+.eidolon-glow {
+    position: absolute;
+    inset: -1rem;
+    animation: pulse 2s infinite;
+}
+
+.eidolon-glow-inner {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom right, rgba(250, 204, 21, 0.3), rgba(251, 146, 60, 0.3));
+    filter: blur(20px);
+    border-radius: 50%;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.eidolon-crystal {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eidolon-number {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.tooltip {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 1rem;
+    background: rgba(0, 0, 0, 0.95);
+    border: 1px solid rgba(168, 85, 247, 0.5);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    width: 288px;
+    z-index: 50;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    display: none;
+}
+
+.eidolon:hover .tooltip {
+    display: block;
+}
+
+.tooltip-title {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #facc15;
+    margin-bottom: 0.5rem;
+}
+
+.tooltip-text {
+    font-size: 0.875rem;
+    color: #d1d5db;
+    line-height: 1.5;
+}
+
+.traces-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.trace-card {
+    background: linear-gradient(to bottom right, rgba(88, 28, 135, 0.3), rgba(30, 58, 138, 0.3));
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    backdrop-filter: blur(4px);
+}
+
+.trace-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.trace-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.5rem;
+    background: linear-gradient(to bottom right, #9333ea, #ec4899);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.trace-icon svg {
+    position: static;
+    width: 28px;
+    height: 28px;
+    fill: white;
+}
+
+.trace-info {
+    flex: 1;
+}
+
+.trace-name {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #e9d5ff;
+    margin-bottom: 0.25rem;
+}
+
+.trace-type {
+    display: inline-block;
+    font-size: 0.75rem;
+    color: #c084fc;
+    background: rgba(88, 28, 135, 0.4);
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.trace-description {
+    color: #9ca3af;
+    margin-left: 64px;
+}
+
+.lightcone-section {
+    margin-bottom: 1.5rem;
+}
+
+.lightcone-container {
+    display: flex;
+    gap: 1.5rem;
+    background: linear-gradient(to bottom right, rgba(88, 28, 135, 0.2), rgba(30, 58, 138, 0.2));
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    backdrop-filter: blur(4px);
+}
+
+.lightcone-image {
+    width: 180px;
+    height: 240px;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: linear-gradient(to bottom right, rgba(168, 85, 247, 0.3), rgba(59, 130, 246, 0.3));
+    border: 2px solid rgba(250, 204, 21, 0.4);
+    position: relative;
+}
+
+.lightcone-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.lightcone-rarity {
+    position: absolute;
+    bottom: 0.5rem;
+    left: 0.5rem;
+    display: flex;
+    gap: 0.125rem;
+}
+
+.lightcone-rarity .star {
+    width: 14px;
+    height: 14px;
+}
+
+.lightcone-details {
+    flex: 1;
+}
+
+.lightcone-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fae8ff;
+    margin-bottom: 0.5rem;
+}
+
+.lightcone-path {
+    display: inline-block;
+    font-size: 0.875rem;
+    color: #892ce0;
+    background: rgba(111, 38, 228, 0.2);
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    border: 1px solid rgba(120, 45, 180, 0.4);
+    margin-bottom: 1rem;
+}
+
+.lightcone-description {
+    color: #d1d5db;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.lightcone-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+.lightcone-stat {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    background: rgba(88, 28, 135, 0.2);
+    border-radius: 0.25rem;
+}
+
+.lightcone-stat-label {
+    color: #9ca3af;
+    font-size: 0.875rem;
+}
+
+.lightcone-stat-value {
+    color: #e9d5ff;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.hidden {
+    display: none;
+}
+
+svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}

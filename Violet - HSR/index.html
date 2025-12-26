@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>:3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="bg-layer"></div>
+        <div class="stars"></div>
+        <div class="nebula"></div>
+        
+        <div class="content">
+            <div class="left-panel">
+                <div class="portrait">
+                    <div class="portrait-box">
+                        <img src="assets/marchlet.png" alt="Marchlet">
+                    </div>
+                    <div class="level-badge">
+                        <span class="level-text">Lv.80</span>
+                    </div>
+                </div>
+
+                <div class="star-container">
+                    <svg class="star" viewBox="0 0 24 24">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                    </svg>
+                    <svg class="star" viewBox="0 0 24 24">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                    </svg>
+                    <svg class="star" viewBox="0 0 24 24">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                    </svg>
+                    <svg class="star" viewBox="0 0 24 24">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                    </svg>
+                    <svg class="star" viewBox="0 0 24 24">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                    </svg>
+                </div>
+
+                <div class="badges">
+                    <div class="badge element-badge">Eepy</div>
+                    <div class="badge path-badge">Yuri</div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="header">
+                    <h1 class="character-name">Violet</h1>
+                    <p class="character-title">The Light of My Life</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab('stats')">Attributes</button>
+                    <button class="tab" onclick="showTab('lightcone')">Light Cone</button>
+                    <button class="tab" onclick="showTab('eidolons')">Eidolons</button>
+                    <button class="tab" onclick="showTab('traces')">Traces</button>
+                </div>
+
+                <div class="content-area">
+                    <div id="stats-content">
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-label">Cuteness</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">999999</span>
+                                    <span class="stat-max">/ 999999</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Eepiness</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">∞</span>
+                                    <span class="stat-max">/ ∞</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Clinginess</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">Always</span>
+                                    <span class="stat-max">/ Always</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Bnuuiness</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">Literal Bnuuy</span>
+                                    <span class="stat-max">/ ∞</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Blush Rate</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">100%</span>
+                                    <span class="stat-max">/ 100%</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Squish</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">Very squish :<</span>
+                                    <span class="stat-max">(it's oke i'll protec you!)</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Lesbian</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">Very lesbian :3</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-label">Love</div>
+                                <div class="stat-values">
+                                    <span class="stat-value">Eternal</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="story-card">
+                            <h3 class="story-title">Character Story</h3>
+                            <p class="story-text">
+                               Born under a sky of frozen stars, she comes into the world swaddled in cold that never really leaves. The universe blesses her with beauty, with longing, with an inherent chill that clings to her skin like starlight frosting. Her rose-lavender hair shines with a soft, otherworldly light, like auroras trailing through dark polar skies, and her mismatched eyes are telling a very true tale. That one shines with gold, bright with love and adoration. The other shines with violet, with longing and with quiet passion. When she beholds another woman, the cold that surrounds her presses in, as if the universe itself holds her gaze.
+                                <br><br>
+                                She treads the way of Yuri with an uninterrupted tradition of subtle looks and the touching of soft hands and the feeling that lingers a little too long. Her element is Eepy and is a strange and odd element because of exhaustion and the desire for the warmth of others. It is known that she is always cold under every kind of weather and that the cold itself is reflected with the way she wields the element known as Eepy.
+                                <br><br>
+                                In combat, her Eepy element extends by blowing snow and silent calm. Allies experience relief in their muscles and breathing and strengthened resolve. They find warmth within her chilly environment rather than cold. It seems that cold just beckons them to be near her. Her enemies do not hesitate due to agony but due to an overwhelming feeling that this battle was never worth fighting for while staying awake for.
+                                <br><br>
+                                Combat skills aside, she is a soft-spoken and constantly chilled person, hands always cold, sleeves rolled down low, leaning slightly toward anyone who is willing to lend her some warmth. The way she laughs is soft, and quite often it accompanies a deep breath, and her listening is laced with a tenderness that sometimes borders on intimacy. She is consciously kind, and that kindness is a deliberate choice she makes every time, particularly with other women. She is a lesbian and there is no doubt that she is also very Sapphic, and her love is genuine and close to reverence. Hand-holding, sharing her clothes, nuzzling her head against another female's shoulder are not her habits. They are her truths.
+                                <br><br>
+                                In a world fixated on warmth, speed, and spectacle, she is something more gentle and very dangerous. An illness that takes people rather than repels them. Evidence that love can be sleepy, slow, and deliberate. That desire can be quiet and have the power to change everything. Amidst the endless stars and endless possibilities, she is the one thing that is always a chill and always a comfort. A lesbian presence sculpted out of ice and exhaustion. A girl who is always cold, always tired, and always full of the ability to love other women in a depth of love that stops the worldbeat in its tracks.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div id="lightcone-content" class="hidden">
+                        <div class="lightcone-section">
+                            <div class="lightcone-container">
+                                <div class="lightcone-image">
+                                    <img src="assets/bnuuy.png" alt="Light Cone">
+                                    <div class="lightcone-rarity">
+                                        <svg class="star" viewBox="0 0 24 24" fill="#facc15">
+                                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                                        </svg>
+                                        <svg class="star" viewBox="0 0 24 24" fill="#facc15">
+                                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                                        </svg>
+                                        <svg class="star" viewBox="0 0 24 24" fill="#facc15">
+                                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                                        </svg>
+                                        <svg class="star" viewBox="0 0 24 24" fill="#facc15">
+                                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                                        </svg>
+                                        <svg class="star" viewBox="0 0 24 24" fill="#facc15">
+                                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="lightcone-details">
+                                    <h2 class="lightcone-title">Eepy Bnuuy</h2>
+                                    <span class="lightcone-path">Eepiness</span>
+                                    <p class="lightcone-description">
+                                        At the peaceful center of winter, where the snow falls lazily and time itself appears to be holding its breath, there is a soft legend of an eepy bnuuy who curled under the falling frost and just… remained. This Light Cone preserves the instant when sleepiness became sacred, when winter’s chill required not resilience but repose. It is whispered that this bnuuy failed to resist winter. She just yawned at winter, hugged her ears tight, and let winter’s snow fall wherever it wanted to.
+                                        <br><br>
+                                        Its wielders begin to realize that the field of battle is slowing, softening, being suffused with kindness. Frost falls lazily through the air like half-remembered thoughts, and enemies falter under the overwhelming compunction to take a nap. The icy motes swirling around the bearer of this power do not sting or sear. They whisper. They comfort. They enfold the world in a quiet that bespeaks being swaddled in a warm blanket while the window thickens with frost.
+                                        <br><br>
+                                        But in the midst of all this, the bnuuy herself stays eepy. Unblinking, her pace slow, her heart too full of gentleness to beat right. It is enough to mesmerize her allies, to see their tension release, to see their breathing slow, to see their strength replenish itself not with violence but with rest. There is victory in the shared breath, not in the blow.
+                                        <br><br>
+                                        Those who witness this Light Cone report hearing it. It is not a melody but an ever-so-gentle pulse. The falling of snow. The thud of a small tail beating against the earth. The sigh of a winter’s yawn. It is a reminder that sometimes the most courageous things you can do is to lie down and let the cold blow over you.
+                                        <br><br>
+                                        “After all, even in the depths of winter, the earth is The eepy bnuuy needs a nap."
+                                    </p>
+                                    <div class="lightcone-stats">
+                                        <div class="lightcone-stat">
+                                            <span class="lightcone-stat-label">Base Eepy</span>
+                                            <span class="lightcone-stat-value">17634</span>
+                                        </div>
+                                        <div class="lightcone-stat">
+                                            <span class="lightcone-stat-label">Base Yuri</span>
+                                            <span class="lightcone-stat-value">29872</span>
+                                        </div>
+                                        <div class="lightcone-stat">
+                                            <span class="lightcone-stat-label">Base Cuddle</span>
+                                            <span class="lightcone-stat-value">26547</span>
+                                        </div>
+                                        <div class="lightcone-stat">
+                                            <span class="lightcone-stat-label">Special Ability</span>
+                                            <span class="lightcone-stat-value">Sesbian Lex :3</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+<div id="eidolons-content" class="hidden">
+    <div class="eidolons-container">
+        <div class="eidolons-glow"></div>
+
+        <div class="constellation">
+            <svg>
+                <defs>
+                    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="rgba(168, 85, 247, 0.6)" />
+                        <stop offset="100%" stop-color="rgba(59, 130, 246, 0.6)" />
+                    </linearGradient>
+                </defs>
+
+                <line x1="50%" y1="5%" x2="85%" y2="25%" stroke="url(#lineGradient)" stroke-width="2"/>
+                <line x1="85%" y1="25%" x2="85%" y2="55%" stroke="url(#lineGradient)" stroke-width="2"/>
+                <line x1="85%" y1="55%" x2="50%" y2="75%" stroke="url(#lineGradient)" stroke-width="2"/>
+                <line x1="50%" y1="75%" x2="15%" y2="55%" stroke="url(#lineGradient)" stroke-width="2"/>
+                <line x1="15%" y1="55%" x2="15%" y2="25%" stroke="url(#lineGradient)" stroke-width="2"/>
+                <line x1="15%" y1="25%" x2="50%" y2="5%" stroke="url(#lineGradient)" stroke-width="2"/>
+            </svg>
+
+            <!-- E1 -->
+            <div class="eidolon" style="top: 5%; left: 50%; transform: translateX(-50%);">
+                <div class="eidolon-glow">
+                    <div class="eidolon-glow-inner"></div>
+                </div>
+
+                <div class="eidolon-crystal">
+                    <svg viewBox="0 0 80 80">
+                        <polygon points="40,5 65,25 65,55 40,75 15,55 15,25"
+                            fill="rgba(168, 85, 247, 0.3)"
+                            stroke="#a855f7"
+                            stroke-width="2"/>
+                    </svg>
+                    <div class="eidolon-number">E1</div>
+                </div>
+
+                <div class="tooltip">
+                    <div class="tooltip-title">Cuddle Protocol</div>
+                    <div class="tooltip-text">
+                        When an ally gains a Comfort Shield, they immediately receive a Cuddle Stack (max 2 stacks).<br>
+                        Each Cuddle Stack grants 5 Energy and 10% CRIT DMG for 2 turns.<br>
+                        When an ally reaches 2 Cuddle Stacks, they restore 5% Max HP and gain 10% DMG Reduction for 1 turn.<br>
+                        <i>Cuddles are not optional. They are a survival mechanic.</i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E2 -->
+            <div class="eidolon" style="top: 25%; right: 15%; transform: translateX(50%);">
+                <div class="eidolon-glow"><div class="eidolon-glow-inner"></div></div>
+
+                <div class="eidolon-crystal">
+                    <svg viewBox="0 0 80 80">
+                        <polygon points="40,5 65,25 65,55 40,75 15,55 15,25"
+                            fill="rgba(168, 85, 247, 0.3)"
+                            stroke="#a855f7"
+                            stroke-width="2"/>
+                    </svg>
+                    <div class="eidolon-number">E2</div>
+                </div>
+
+                <div class="tooltip">
+                    <div class="tooltip-title">Too Tired to Be Hurt</div>
+                    <div class="tooltip-text">
+                        While under a Comfort Shield, allies take 15% reduced DMG and are immune to action-preventing CC.<br>
+                        If an ally resists an effect, they gain 15% SPD for 1 turn.<br>
+                        <i>You cannot interrupt someone who is already lying down.</i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E3 -->
+            <div class="eidolon" style="top: 55%; right: 15%; transform: translateX(50%);">
+                <div class="eidolon-glow"><div class="eidolon-glow-inner"></div></div>
+
+                <div class="eidolon-crystal">
+                    <svg viewBox="0 0 80 80">
+                        <polygon points="40,5 65,25 65,55 40,75 15,55 15,25"
+                            fill="rgba(168, 85, 247, 0.3)"
+                            stroke="#a855f7"
+                            stroke-width="2"/>
+                    </svg>
+                    <div class="eidolon-number">E3</div>
+                </div>
+
+                <div class="tooltip">
+                    <div class="tooltip-title">Yuri, Intensified</div>
+                    <div class="tooltip-text">
+                        Skill Lv. +2 (max 15). Basic ATK Lv. +1 (max 10).<br>
+                        Shared Blanket Theory grants an extra 10% ATK if two or more allies are shielded.<br>
+                        <i>Lesbian synergy scales exponentially.</i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E4 -->
+            <div class="eidolon" style="top: 75%; left: 50%; transform: translateX(-50%);">
+                <div class="eidolon-glow"><div class="eidolon-glow-inner"></div></div>
+
+                <div class="eidolon-crystal">
+                    <svg viewBox="0 0 80 80">
+                        <polygon points="40,5 65,25 65,55 40,75 15,55 15,25"
+                            fill="rgba(168, 85, 247, 0.3)"
+                            stroke="#a855f7"
+                            stroke-width="2"/>
+                    </svg>
+                    <div class="eidolon-number">E4</div>
+                </div>
+
+                <div class="tooltip">
+                    <div class="tooltip-title">Cold Hands Seek Warmer Ones</div>
+                    <div class="tooltip-text">
+                        CRIT hits from shielded allies apply Eepy Vulnerability, increasing Eepy DMG taken by 10% (max 2).<br>
+                        <i>The longer the touch lingers, the weaker resistance becomes.</i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E5 -->
+            <div class="eidolon" style="top: 55%; left: 15%; transform: translateX(-50%);">
+                <div class="eidolon-glow"><div class="eidolon-glow-inner"></div></div>
+
+                <div class="eidolon-crystal">
+                    <svg viewBox="0 0 80 80">
+                        <polygon points="40,5 65,25 65,55 40,75 15,55 15,25"
+                            fill="rgba(168, 85, 247, 0.3)"
+                            stroke="#a855f7"
+                            stroke-width="2"/>
+                    </svg>
+                    <div class="eidolon-number">E5</div>
+                </div>
+
+                <div class="tooltip">
+                    <div class="tooltip-title">Waltz Without End</div>
+                    <div class="tooltip-text">
+                        Ultimate Lv. +2, Talent Lv. +2.<br>
+                        Field of Lingering Warmth lasts 1 extra turn.<br>
+                        <i>Some dances are not meant to end quickly.</i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E6 -->
+            <div class="eidolon" style="top: 25%; left: 15%; transform: translateX(-50%);">
+                <div class="eidolon-glow"><div class="eidolon-glow-inner"></div></div>
+
+                <div class="eidolon-crystal">
+                    <svg viewBox="0 0 80 80">
+                        <polygon points="40,5 65,25 65,55 40,75 15,55 15,25"
+                            fill="rgba(168, 85, 247, 0.3)"
+                            stroke="#a855f7"
+                            stroke-width="2"/>
+                    </svg>
+                    <div class="eidolon-number">E6</div>
+                </div>
+
+                <div class="tooltip">
+                    <div class="tooltip-title">Lie Down Together</div>
+                    <div class="tooltip-text">
+                        Allies enter Shared Dream for 2 turns.<br>
+                        One action per turn costs no Energy.<br>
+                        Defeat is prevented once, granting a 30% Max HP Comfort Shield.<br>
+                        <i>Victory is temporary. Rest, affection, and lesbian solidarity are eternal.</i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+                    <div id="traces-content" class="hidden">
+                        <div class="traces-list">
+                            <div class="trace-card">
+                                <div class="trace-header">
+                                    <div class="trace-icon">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                        </svg>
+                                    </div>
+                                    <div class="trace-info">
+                                        <div class="trace-name">Cuddlebonk</div>
+                                        <span class="trace-type">Basic ATK</span>
+                                    </div>
+                                </div>
+                                <div class="trace-description">
+                                    She delivers a slow, half-asleep bonk fueled by sapphic intent, dealing Eepy DMG equal to 50% of her ATK to a single enemy. Targets hit feel an overwhelming sense that this fight could have been avoided with a nap.
+                                </div>
+                            </div>
+
+                            <div class="trace-card">
+                                <div class="trace-header">
+                                    <div class="trace-icon">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M12 2L2 19.5h20L12 2zm0 4l7 12H5l7-12z"/>
+                                        </svg>
+                                    </div>
+                                    <div class="trace-info">
+                                        <div class="trace-name">Shared Blanket Theory</div>
+                                        <span class="trace-type">Skill</span>
+                                    </div>
+                                </div>
+                                <div class="trace-description">
+                                    Increases all allies' ATK by 40% because confidence skyrockets when women support women.
+                                    Grants all allies a Comfort Shield that absorbs DMG equal to 25% of her Max HP for 3 turns.
+                                    While shielded, allies' attacks deal additional Eepy DMG equal to 30% of her ATK, representing borrowed strength, lingering glances, and mutual understanding.
+                                </div>
+                            </div>
+
+                            <div class="trace-card">
+                                <div class="trace-header">
+                                    <div class="trace-icon">
+                                        <svg viewBox="0 0 24 24">
+                                            <circle cx="12" cy="12" r="3"/>
+                                            <path d="M12 1v6m0 6v6M1 12h6m6 0h6"/>
+                                        </svg>
+                                    </div>
+                                    <div class="trace-info">
+                                        <div class="trace-name">Midnight Yuri Waltz</div>
+                                        <span class="trace-type">Ultimate</span>
+                                    </div>
+                                </div>
+                                <div class="trace-description">
+                                    Deals Eepy DMG equal to 250% of her ATK to all enemies.
+                                    Inflicts Sleepy Freeze for 1 turn, leaving enemies emotionally unprepared and physically exhausted.
+                                    Increases all allies' CRIT Rate by 30% and DMG dealt by 50% for 3 turns, because sapphic unity is busted.
+                                    Creates a Field of Lingering Warmth for 2 turns, where enemies take 20% increased DMG due to being very much not include
+                                </div>
+                            </div>
+
+                            <div class="trace-card">
+                                <div class="trace-header">
+                                    <div class="trace-icon">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                    </div>
+                                    <div class="trace-info">
+                                        <div class="trace-name">Soft Heart, Soft Landing</div>
+                                        <span class="trace-type">Talent</span>
+                                    </div>
+                                </div>
+                                <div class="trace-description">
+                                    Restores 3% of her Max HP to all allies.
+                                    Grants 10 Energy to that ally because emotional affirmation is energizing.
+                                    Can trigger once per turn per ally, because she cares a lot.
+                                </div>
+                            </div>
+
+                            <div class="trace-card">
+                                <div class="trace-header">
+                                    <div class="trace-icon">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M20 6L9 17l-5-5"/>
+                                        </svg>
+                                    </div>
+                                    <div class="trace-info">
+                                        <div class="trace-name">Nap Before Battle</div>
+                                        <span class="trace-type">Technique</span>
+                                    </div>
+                                </div>
+                                <div class="trace-description">
+                                    All allies gain 20% increased SPD for 2 turns, moving faster thanks to mutual reliance.
+                                    Allies also start with Comfort Shields that absorb DMG equal to 20% of her Max HP, because no one should face the world without protection.
+                                </div>
+                            </div>
+
+                            <div class="trace-card">
+                                <div class="trace-header">
+                                    <div class="trace-icon">
+                                        <svg viewBox="0 0 24 24">
+                                            <rect x="3" y="3" width="7" height="7"/>
+                                            <rect x="14" y="3" width="7" height="7"/>
+                                            <rect x="3" y="14" width="7" height="7"/>
+                                            <rect x="14" y="14" width="7" height="7"/>
+                                        </svg>
+                                    </div>
+                                    <div class="trace-info">
+                                        <div class="trace-name">Cold Hands, Gay Heart</div>
+                                        <span class="trace-type">Ascension Bonus</span>
+                                    </div>
+                                </div>
+                                <div class="trace-description">
+                                    All allies deal 15% increased Eepy DMG just by being near her.
+                                    Allies under her shield gain 30% Effect RES, representing emotional stability gained through lesbian solidarity and shared warmth.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
